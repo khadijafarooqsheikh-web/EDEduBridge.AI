@@ -98,6 +98,7 @@ NODE_ENV=production npm start
 └── src/
     ├── App.tsx         # Main EduBridge AI workspace
     ├── index.css       # Tailwind CSS v4 styles
+url:https://edubridge-ai-8863.ai.studio
     ├── main.tsx        # React entry point
     ├── types.ts        # Shared TypeScript interfaces
     └── components/     # Modular UI views (Bridge, Tutor, Quiz, Saved Guides)
